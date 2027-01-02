@@ -19,6 +19,9 @@ on:
         required: false
         default: "15"
 
+permissions:
+  contents: read
+
 jobs:
   retrain:
     name: Retrain Model via MLflow Project
